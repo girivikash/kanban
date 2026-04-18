@@ -88,4 +88,7 @@ src/
 
 ---
 
+# vercel deployment link 
+kanban-two-pearl.vercel.app 
+
 Made with ❤️ for productivity. Happy tasking! 🚀
